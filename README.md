@@ -1,6 +1,6 @@
 # CT127 Programming for Data Analysis
 
-This codespace holds the Python environment for the module. Lab files are added week by week.
+This codespace holds the Python environment for the module. This will be updated constantly, please check for latest updates.
 
 ## What is in this repository
 
@@ -10,7 +10,11 @@ This codespace holds the Python environment for the module. Lab files are added 
 | `uv.lock` | The exact versions that were installed from that list |
 | `submissions/` | Homework you hand in. Lab work stays outside this folder |
 
-Hidden from the Explorer: `.devcontainer/` (how the codespace is built), `.vscode/` (editor settings), `.python-version` (Python 3.12) and `.gitignore`.
+Run the following commands in the terminal:
+```
+source .venv/bin/activate  # activates env in the terminal
+uv pip list                # lists installed packages
+```
 
 ## Notebooks
 
@@ -18,7 +22,17 @@ Open a `.ipynb` file. If it asks for a kernel, choose **Select Kernel**, then th
 
 ## Python packages
 
-The packages are managed by `uv` and installed in `.venv`. To add a package, run `uv add <name>` in a terminal. `uv` updates `pyproject.toml` and `uv.lock` and installs it. Then restart the notebook kernel.
+All packages in the environment are managed by `uv` and installed in `.venv`. 
+
+To add a package, run:
+
+```
+uv add <name>
+``` 
+
+The `uv` manager updates both `pyproject.toml` and `uv.lock` files and installs it. Then restart the notebook kernel to reflect changes.
+
+See `uv` [documentation](https://docs.astral.sh/uv/guides/projects/).
 
 ## Terminal
 
