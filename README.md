@@ -11,7 +11,8 @@ This codespace holds the Python environment for the module. This will be updated
 | `submissions/` | Homework you hand in. Lab work stays outside this folder |
 
 Run the following commands in the terminal:
-```
+
+```bash
 source .venv/bin/activate  # activates env in the terminal
 uv pip list                # lists installed packages
 ```
@@ -26,9 +27,9 @@ All packages in the environment are managed by `uv` and installed in `.venv`.
 
 To add a package, run:
 
-```
+```bash
 uv add <name>
-``` 
+```
 
 The `uv` manager updates both `pyproject.toml` and `uv.lock` files and installs it. Then restart the notebook kernel to reflect changes.
 

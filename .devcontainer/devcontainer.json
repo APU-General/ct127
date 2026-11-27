@@ -10,7 +10,14 @@
       "extensions": [
         "ms-python.python",
         "ms-toolsai.jupyter"
-      ]
+      ],
+      "settings": {
+        "files.exclude": {
+          ".devcontainer": true,
+          ".vscode": true,
+          ".venv": true
+        }
+      }
     }
   }
 }
