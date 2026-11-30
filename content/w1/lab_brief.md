@@ -49,7 +49,7 @@ R is case sensitive: `movies` and `Movies` are different names. Every opening br
 
 The code is in three scripts in the Files panel: `0_vectors.r` (Part 2), `1_dataframes.r` (Parts 3 and 4) and `2_transform.r` (Parts 5 and 6). Run the lines one at a time and read the Console before moving on. The data files are in the `data` folder in the same panel. The lab debrief with solutions is released at the end of the week, so try every task first.
 
-### Part 1: Setup (0 to 15 minutes)
+### Part 1: Setup
 
 **Task 1.1: Open the project.**
 
@@ -60,7 +60,7 @@ The code is in three scripts in the Files panel: `0_vectors.r` (Part 2), `1_data
 - Click `0_vectors.r` in the Files panel. Click the first line and press Ctrl+Enter.
 - The line runs in the Console, which shows the result or an error. `print()` shows whatever is inside its brackets.
 
-### Part 2: Data types and vectors (15 to 30 minutes)
+### Part 2: Data types and vectors
 
 Every value in R has a type. A vector is an ordered list of values of one type, and every data set is built from vectors.
 
@@ -88,7 +88,7 @@ Every value in R has a type. A vector is an ordered list of values of one type, 
 - Run `watched <- c(TRUE, TRUE, FALSE, TRUE, FALSE)` and `sum(watched)`.
 - TRUE counts as 1 and FALSE as 0, so `sum()` counts the TRUE values. `ratings`, `minutes` and `watched` are columns of the movie table in Part 3.
 
-### Part 3: CSV files and data frames (30 to 65 minutes)
+### Part 3: CSV files and data frames
 
 A CSV file is plain text with one row per line and values separated by commas. `movies.csv` holds five movies:
 
@@ -141,7 +141,7 @@ Iron Valley,2018,Action,126,7.2,FALSE
 - Run `write.csv(movies, "movies_hours.csv", row.names = FALSE)` and open the new file with **View File**.
 - `row.names = FALSE` leaves out the row-number column R would otherwise add.
 
-### Part 4: Data from a web address (65 to 85 minutes)
+### Part 4: Data from a web address
 
 This part reads two tables. The first is a products table of 100 rows held at a web address, with columns such as Name, Brand, Category, Price and Stock. The second, `data/student_metrics.csv`, holds one row per student, with columns such as Department, Gender, Attendance, Job and Overall (overall result, up to 4).
 
@@ -173,7 +173,7 @@ class(students$Attendance)
 - Run `students$Gender <- factor(students$Gender)` and `students$Hometown <- factor(students$Hometown)`, then `levels()` on each.
 - Without `levels =`, levels are the unique values in alphabetical order, which suits categories with no natural order.
 
-### Part 5: Statistics and missing values (85 to 95 minutes)
+### Part 5: Statistics and missing values
 
 Parts 5 and 6 are in `2_transform.r`. Its first two lines read the data again, so the script runs on its own.
 
@@ -197,7 +197,7 @@ Parts 5 and 6 are in `2_transform.r`. Its first two lines read the data again, s
 - Run `sum(is.na(students$Overall))` and `sum(is.na(students))`.
 - Both are 0, so this data has no missing values.
 
-### Part 6: Selecting, combining and creating data (95 to 115 minutes)
+### Part 6: Selecting, combining and creating data
 
 **Task 6.1: Select rows and columns with subset().**
 

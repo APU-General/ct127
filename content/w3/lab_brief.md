@@ -78,7 +78,7 @@ In `pipeline.py` you write `ingest()`, `validate()` and `preprocess()`, then con
 
 Read the steps of each task and try to write the code before you look at the code under them. The lab debrief with solutions is released at the end of the week, so try every task first. Tasks you do not finish in the lab become homework.
 
-### Part 1: Set up and download (0 to 15 minutes)
+### Part 1: Set up and download
 
 **Task 1.1: Add the packages.**
 
@@ -92,7 +92,7 @@ Read the steps of each task and try to write the code before you look at the cod
 - In the terminal, run `python get_tlc_data.py`.
 - Check that `data/raw/` holds the July, August and September files.
 
-### Part 2: Walk through the stages (15 to 25 minutes)
+### Part 2: Walk through the stages
 
 **Task 2.1: Run Part A of the notebook.**
 
@@ -108,7 +108,7 @@ Read the steps of each task and try to write the code before you look at the cod
 - Each function you write ends with `return`, which gives the result back.
 - Parts 3 to 7 show the code. Type it yourself rather than pasting it, and say what each line does. In Part 9 you write your own.
 
-### Part 3: Ingest (25 to 33 minutes)
+### Part 3: Ingest
 
 **Task 3.1: Write `ingest(path)`.**
 
@@ -131,7 +131,7 @@ def ingest(path):
 - Save `pipeline.py` and run the Ingest check in Part B.
 - The result has 23 columns: the 22 in the file and `source_file`.
 
-### Part 4: Validate (33 to 43 minutes)
+### Part 4: Validate
 
 **Task 4.1: Write `validate(df, schema)`.**
 
@@ -156,7 +156,7 @@ def validate(df, schema):
 
 - Run the Validate check in Part B. Expect an empty list, then a list naming the dropped column.
 
-### Part 5: Preprocess (43 to 50 minutes)
+### Part 5: Preprocess
 
 **Task 5.1: Write `preprocess(frames)`.**
 
@@ -180,14 +180,14 @@ def preprocess(frames):
 - Run the Preprocess check in Part B. The same three rows go in twice, so 3 should come out.
 - Missing values stay as they are this week. You deal with them in week 4.
 
-### Part 6: Store (50 to 55 minutes)
+### Part 6: Store
 
 **Task 6.1: Read `store(df)`.**
 
 - This function is given. It creates `data/processed/`, saves the table as parquet and as CSV, then calls `save_to_database(df)`.
 - You do not need to remember how the database is set up.
 
-### Part 7: Connect the stages (55 to 70 minutes)
+### Part 7: Connect the stages
 
 This part shows the structure of the whole pipeline. In `main()`, lines inside the loop are indented by eight spaces, lines inside an `if` in the loop by twelve, and lines after the loop go back to four.
 
@@ -233,7 +233,7 @@ def main():
 
 - In the terminal, run `python pipeline.py`. You should see one line for each file, then the total.
 
-### Part 8: Check what was stored (70 to 75 minutes)
+### Part 8: Check what was stored
 
 **Task 8.1: Compare the files.**
 
@@ -244,7 +244,7 @@ def main():
 - Run the Database check cell. The count should equal the number of rows in the parquet file.
 - Optional: run the next cell. It answers a descriptive question from the lecture: how many trips used each payment type. The data dictionary explains the codes. "Why do some trips show a tip of zero?" is a diagnostic question: the data dictionary says that cash tips are not recorded.
 
-### Part 9: Your own check (75 to 85 minutes)
+### Part 9: Your own check
 
 **Task 9.1: Are all the trips really from July to September?**
 
@@ -258,7 +258,7 @@ def main():
 
 - Would you drop, fix or keep these rows? Write one sentence that says why.
 
-### Part 10: Recap (85 to 90 minutes)
+### Part 10: Recap
 
 You should take away three things: the order of the stages, what ingestion does, and what preprocessing does. Be ready to answer these:
 
