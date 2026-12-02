@@ -106,21 +106,20 @@ In a notebook, choose **Select Kernel**, then the `.venv` environment.
 
 Run `uv sync` again whenever `pyproject.toml` or `uv.lock` changes, for example after `uv add` or after you pull a new version of those files. Do not edit `uv.lock` by hand: `uv` rewrites it for you.
 
-### 3. Week 3 database
+### 3. Week 3 database (optional)
 
-Week 3 saves data into a PostgreSQL database. The database is a program that must be running, and the code finds it through settings (`PGHOST`, `PGUSER` and others) that are part of the dev container. On your own computer neither exists, so `python pipeline.py` stops with `KeyError: 'PGHOST'` or a connection error.
+Week 3 saves data into a PostgreSQL database. The database is a program that must be running, and the code finds it through configurations (`PGHOST`, `PGUSER` and others) that are part of the dev container. On your own computer, `python pipeline.py` with raise `KeyError: 'PGHOST'` or a connection error.
 
-To get both, run the project in a dev container. It starts Python and the database together, as in the lab.
+Locally, you will need to run the project in a dev container, starting both Python and the database together.
 
 1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/). On Windows, accept the prompt to enable WSL 2 if Docker Desktop shows one.
-2. Open Docker Desktop and wait until it says it is running. Keep it open while you work.
+2. Open Docker Desktop and wait until it says it is running.
 3. In VS Code, open **Extensions**, search for **Dev Containers** (by Microsoft) and click **Install**.
 4. Open your project folder in VS Code.
 5. Open the Command Palette (Ctrl+Shift+P, or Cmd+Shift+P on a Mac) and run **Dev Containers: Reopen in Container**.
-6. Wait. The first time takes several minutes while Docker downloads the images and `uv sync` runs.
-7. Check the bottom-left corner of VS Code. It shows **Dev Container: CT127** when you are inside.
+6. The first time may take several minutes while Docker downloads the images and `uv sync` runs.
 
-Run the week 3 commands in the terminal that opens inside the container. To leave, run **Dev Containers: Reopen Folder Locally**. Your files are the same in both places.
+Once the container is fired up, run the week 3 commands in the terminal. To leave, run **Dev Containers: Reopen Folder Locally**. Your files are the same in both places.
 
 ## Submitting homework
 
