@@ -1,12 +1,12 @@
 # CT127 Programming for Data Analysis
 
-This repository holds the Python environment for the module. This will be updated constantly, please check for latest updates.
+This codespace holds the Python environment for the module. This will be updated constantly, please check for latest updates.
 
-## What is in this repository
+## Repository contents
 
 | Item | What it is |
 | --- | --- |
-| `pyproject.toml` | The list of Python packages this project uses |
+| `pyproject.toml` | The list of Python packages this codespace uses |
 | `uv.lock` | The exact versions that were installed from that list |
 | `submissions/` | Homework you hand in. Lab work stays outside this folder |
 
