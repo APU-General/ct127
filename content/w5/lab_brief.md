@@ -18,13 +18,6 @@ This week you use the clean green taxi table from week 4 to answer questions. We
 
 - Fetch the week 5 files into your Codespace with the steps in the README. Confirm that `w5/` holds `transform.ipynb`.
 - Confirm that the `w5/data/` folder holds `green_2026_q3_clean.parquet`. This is a copy of the week 4 output, so everyone's counts match the numbers in the notebook. It has 127,686 rows.
-- Optional: to use your own week 4 output instead, open a terminal in `w5/` and run:
-
-  ```bash
-  cp ../w4/data/processed/green_2026_q3_clean.parquet data/
-  ```
-
-  This replaces the shipped copy. Your counts match the notebook only if you completed every step in week 4.
 - Read the lecture notes on the dplyr-to-pandas map and the assignment brief.
 
 ### Files in w5
@@ -185,7 +178,7 @@ For errors not listed, ask the lecturer or debug responsibly with AI.
 | Where | Error or symptom | Resolution |
 | --- | --- | --- |
 | Part 1 | `FileNotFoundError` | `w5/data/green_2026_q3_clean.parquet` is missing, or the notebook is not in `w5/`; fetch the week 5 folder again |
-| Part 1 | The row count is not 127,686 | You replaced the shipped file with your own week 4 output, and a week 4 step differs; fetch the week 5 folder again to get the shipped copy |
+| Part 1 | The row count is not 127,686 | The file in `w5/data/` was changed; fetch the week 5 folder again to get the original |
 | Part 2 | `KeyError: 'ehail_fee'` | The drop cell ran twice; restart the kernel and run from the top |
 | Part 2 | `Cannot setitem on a Categorical with a new category` | `fillna` on a category column; go through `astype("object")` first |
 | Part 3 | `ValueError: The truth value of a Series is ambiguous` | Use `&`, `\|` and `~` with brackets around each condition, not `and` or `or` |
